@@ -14,7 +14,7 @@
   Zone-based accumulation (sells less when price is cheap, keeps more of the coin),
   Telegram control per pair, crash-safe order recovery, runs 24/7 on a VPS. *(private)*
 - **Perp grid bot** — two-way adaptive grid for perp DEX. *(in progress)*
-- **ICT Concepts indicators** — multi-timeframe FVG, BPR, MSS/BOS and order blocks for TradingView.
+- **[ICT Concepts indicators](https://github.com/riannnpr/arin-huxley)** — multi-timeframe FVG, BPR, MSS/BOS and order blocks for TradingView.
 - **MT5 EA tuning** — testing and optimizing grid EAs on XAUUSD.
 
 ### 📈 How I trade
