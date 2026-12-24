@@ -13,9 +13,6 @@
 - **SpotGrid** — multi-pair spot grid bot for Hyperliquid.
   Zone-based accumulation (sells less when price is cheap, keeps more of the coin),
   Telegram control per pair, crash-safe order recovery, runs 24/7 on a VPS. *(private)*
-- **[zone-grid-backtest](https://github.com/riannnpr/zone-grid-backtest)** — Python backtester for zone-based accumulation grids.
-  Compares zone settings with a standard grid and buy & hold,
-  using Hyperliquid price history or your own CSV. *(view only)*
 - **Perp grid bot** — two-way adaptive grid for perp DEX. *(in progress)*
 - **ICT Concepts indicators** — multi-timeframe FVG, BPR, MSS/BOS and order blocks for TradingView.
 - **MT5 EA tuning** — testing and optimizing grid EAs on XAUUSD.
