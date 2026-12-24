@@ -7,6 +7,9 @@
 
 ### 🔧 What I'm building
 
+- **[LVN-Volume-Profile](https://github.com/riannnpr/LVN-Volume-Profile)** — free TradingView indicator (Pine Script v6).
+  Finds the swings in a trend, draws a volume profile on each leg,
+  and marks the Low Volume Nodes closest to the POC.
 - **SpotGrid** — multi-pair spot grid bot for Hyperliquid.
   Zone-based accumulation (sells less when price is cheap, keeps more of the coin),
   Telegram control per pair, crash-safe order recovery, runs 24/7 on a VPS. *(private)*
