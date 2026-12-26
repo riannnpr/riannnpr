@@ -13,6 +13,8 @@
 - **SpotGrid** — multi-pair spot grid bot for Hyperliquid.
   Zone-based accumulation (sells less when price is cheap, keeps more of the coin),
   Telegram control per pair, crash-safe order recovery, runs 24/7 on a VPS. *(private)*
+- **[arinhuxley.com](https://arinhuxley.com)** — my personal lab: a SpotGrid showcase, crypto market data
+  and 3D web experiments.
 - **Perp grid bot** — two-way adaptive grid for perp DEX. *(in progress)*
 - **[ICT Concepts indicators](https://github.com/riannnpr/arin-huxley)** — multi-timeframe FVG, BPR, MSS/BOS and order blocks for TradingView and the Exness web terminal.
 - **MT5 EA tuning** — testing and optimizing grid EAs on XAUUSD.
